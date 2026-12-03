@@ -18,7 +18,7 @@ $stream = [IO.File]::Open($archive, 'Create')
 try {
     $zip = [IO.Compression.ZipArchive]::new($stream, 'Create')
     try {
-        foreach ($file in 'plugin.toml','languages/nginx.toml','dist/plugin.wasm','LICENSE','licenses/meanmail-MIT.txt','licenses/OpenIDEA-Apache-2.0.txt','README.md') {
+        foreach ($file in 'plugin.toml','languages/nginx.toml','dist/plugin.wasm','icons/nginx.svg','icons/theme.json','LICENSE','licenses/meanmail-MIT.txt','licenses/OpenIDEA-Apache-2.0.txt','README.md') {
             [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,(Join-Path $PSScriptRoot $file),$file) | Out-Null
         }
     } finally { $zip.Dispose() }

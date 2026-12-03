@@ -1,6 +1,6 @@
 id = "kaamil95.nginx"
 name = "Nginx Configuration"
-version = "0.1.0"
+version = "0.1.2"
 authors = ["kaamil95"]
 license = "MIT"
 description = "NGINX configuration highlighting, block navigation, folding and syntax diagnostics."
@@ -15,3 +15,13 @@ path = "languages/nginx.toml"
 [[contributes.providers]]
 languages = ["nginx"]
 kinds = ["diagnostics"]
+
+[[contributes.fileIcons]]
+id = "nginx"
+patterns = ["nginx.conf", "*.nginx.conf"]
+icon = "icons/nginx.svg"
+
+[[contributes.iconThemes]]
+id = "site-files"
+label = "NGINX Configuration"
+path = "icons/theme.json"

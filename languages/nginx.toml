@@ -1,6 +1,13 @@
 id = "nginx"
 name = "NGINX Configuration"
-extensions = ["conf"]
-filenames = ["nginx.conf"]
+filenames = ["nginx.conf", "*.nginx.conf"]
 line-comment = "#"
 indent = { tab-size = 4, insert-spaces = true }
+
+# Ordinary .conf files belong to the built-in INI language. Match the enclosing
+# nginx directory before extension lookup, including files in its subfolders.
+[[framework-files]]
+folder = "nginx"
+extensions = ["conf"]
+root-markers = ["nginx"]
+root-marker-in-parent = true

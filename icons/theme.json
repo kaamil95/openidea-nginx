@@ -1,0 +1,8 @@
+{
+  "iconDefinitions": { "nginx": "icons/nginx.svg" },
+  "fileNames": { "nginx.conf": "nginx" },
+  "fileExtensions": { "nginx.conf": "nginx" },
+  "patterns": [
+    { "pattern": "(^|/)nginx/.*[.]conf$", "target": "file", "path": true, "icon": "nginx" }
+  ]
+}
