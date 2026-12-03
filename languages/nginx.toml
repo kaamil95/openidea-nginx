@@ -1,0 +1,6 @@
+id = "nginx"
+name = "NGINX Configuration"
+extensions = ["conf"]
+filenames = ["nginx.conf"]
+line-comment = "#"
+indent = { tab-size = 4, insert-spaces = true }
